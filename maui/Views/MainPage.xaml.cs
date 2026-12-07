@@ -13,12 +13,12 @@ public partial class MainPage : ContentPage
 
         if (string.IsNullOrEmpty(nombre))
         {
-            lblResultado.Text = "Escribe tu nombre";
+            lblResultado.Text = "Escribe tu nombre bro (｡•́︿•̀｡)";
         }
         else
         {
 			
-            lblResultado.Text = $"Hola, {nombre}";
+            lblResultado.Text = $"Holaaaa, {nombre}, ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧";
         }
     }
 }

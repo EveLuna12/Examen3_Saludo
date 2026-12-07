@@ -5,21 +5,25 @@
              BackgroundColor="White"
              Title="Saludo">
 
-    <VerticalStackLayout Padding="24" Spacing="16" VerticalOptions="Center">
+    <VerticalStackLayout Padding="24"
+                         Spacing="16"
+                         VerticalOptions="Start">
         <Label Text="Mi primera app"
                FontSize="26"
                FontAttributes="Bold"
                HorizontalOptions="Center" />
 
         <Entry x:Name="txtNombre"
-               Placeholder="Escribe tu nombre porfa" />
+               Placeholder="Escribe tu nombre porfa 𐔌՞ ܸ.ˬ.ܸ՞𐦯"
+               FontSize="18" />
 
-        <Button Text="Saludar"
+        <Button Text="Saludar ꉂ(˵˃ ᗜ ˂˵)"
                 Clicked="OnSaludarClicked" />
 
         <Label x:Name="lblResultado"
                Text=""
                FontSize="18"
+               Margin="0,12,0,0"
                HorizontalOptions="Center" />
     </VerticalStackLayout>
 
