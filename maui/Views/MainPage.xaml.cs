@@ -18,7 +18,7 @@ public partial class MainPage : ContentPage
         else
         {
 			
-            lblResultado.Text = $"Holaaaa, {nombre}, ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧";
+            lblResultado.Text = $"Holaaaa, {nombre} ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧";
         }
     }
 }
